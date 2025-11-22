@@ -1,0 +1,36 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment variables
+.env
+.env.local
+
+# Build files (if using build tools)
+dist/
+build/
+node_modules/
+
+# Keep your PDF and images
+!*.pdf
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+

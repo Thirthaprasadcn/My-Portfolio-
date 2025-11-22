@@ -1,0 +1,16 @@
+# GitHub Pages Configuration
+title: Thirthaprasad C N - Portfolio
+description: Aspiring AI & ML Engineer Portfolio
+theme: jekyll-theme-minimal
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - .gitignore
+  - .github/
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
